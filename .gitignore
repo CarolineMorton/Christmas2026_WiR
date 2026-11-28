@@ -1,0 +1,18 @@
+# Rust build output
+/target/
+**/target/
+
+# Backup files from rustfmt
+**/*.rs.bk
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# macOS
+.DS_Store
+
+# Environment files
+.env
