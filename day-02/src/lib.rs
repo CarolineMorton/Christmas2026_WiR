@@ -1,0 +1,75 @@
+//! Day 2: Nice, Naughty, and It's Complicated
+//!
+//! Pip has a name and a town from each letter. Now each child needs a
+//! proper record, with Bramble's verdict and a gift to go with it.
+//!
+//! Before anything else, add your first crates:
+//!
+//! ```text
+//! cargo add serde --features derive
+//! cargo add serde_json
+//! ```
+//!
+//! Then replace each `todo!()` with your own code, and run:
+//!
+//! ```text
+//! cargo test -p day-02
+//! ```
+
+#[derive(Debug, Clone, PartialEq)]
+pub enum Behaviour {
+    Nice,
+    Naughty,
+    Complicated { reason: String },
+}
+
+/// What goes in the sack. Every child gets something!
+#[derive(Debug, Clone, PartialEq)]
+pub enum Gift {
+    Teddy,
+    Socks,
+    Book,
+}
+
+/// One child on the list.
+///
+/// TODO: add three public fields: name, town, and behaviour
+#[derive(Debug, Clone, PartialEq)]
+pub struct Child {}
+
+impl Behaviour {
+    /// Describe a behaviour in words, for the new list
+    pub fn describe(&self) -> String {
+        todo!("describe {self:?}")
+    }
+}
+
+impl Child {
+    /// Make a new `Child`.
+    ///
+    /// `name` and `town` come in as `&str`, but the struct stores `String`s.
+    pub fn new(name: &str, town: &str, behaviour: Behaviour) -> Child {
+        todo!("make a child called {name} from {town} who is {behaviour:?}")
+    }
+
+    /// The record from Day 1: `"name: {name}, town: {town}"`.
+    pub fn record(&self) -> String {
+        todo!("make a record for {self:?}")
+    }
+
+    /// Juniper's gift rules:
+    ///
+    /// - `Nice` gets `Gift::Teddy`
+    /// - `Naughty` gets `Gift::Socks`
+    /// - `Complicated` (for any reason) gets `Gift::Book`
+    ///
+    /// Use a `match` on `self.behaviour`.
+    pub fn gift(&self) -> Gift {
+        todo!("choose a gift for {self:?}")
+    }
+
+    /// Save this child as JSON for the new system, using `serde_json`.
+    pub fn to_json(&self) -> String {
+        todo!("turn {self:?} into JSON")
+    }
+}

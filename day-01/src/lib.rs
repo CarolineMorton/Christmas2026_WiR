@@ -1,4 +1,4 @@
-//! Day 1: Dear Workshop
+//! Day 1: Dear Santa
 //!
 //! The letters are a mess. Help Pip tidy them up!
 //!

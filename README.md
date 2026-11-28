@@ -31,7 +31,7 @@ Here is an overview of the twelve days and the Rust topics they cover:
 
 | Day           | Chapter                             | Rust topic                                   |
 | ------------- | ----------------------------------- | -------------------------------------------- |
-| [1](day-01/)  | Dear Workshop                       | Strings: `&str` and `String`                 |
+| [1](day-01/)  | Dear Santa                          | Strings: `&str` and `String`                 |
 | [2](day-02/)  | Nice, Naughty, and It's Complicated | Structs, enums, and your first crate (serde) |
 | [3](day-03/)  | Who Has the Sleigh Key?             | Ownership and borrowing                      |
 | [4](day-04/)  | The Great Sort                      | `Vec` and iterators                          |

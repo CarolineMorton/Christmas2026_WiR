@@ -1,4 +1,4 @@
-# Day 1: Dear Workshop
+# Day 1: Dear Santa
 
 _Topic: Strings in Rust_
 
@@ -101,7 +101,7 @@ A few more things that are useful to know today:
 
 What Pip needs to do is to be able to take in a letter as a `&str`, process it, and produce the cleaned-up information as a `String`. For this initial task we are not going to be getting into the borrowing details of Rust; we'll focus on reading and transforming the text. This means we'll be working with `&str` inputs and returning new `String` values without worrying about lifetimes or references for now.
 
-The trouble is that the letters come in all sorts of messy formats, with inconsistent spacing, capitalization, and sometimes missing information. Pip's code needs to handle these variations and extract the relevant details reliably. We want to be able to process any letter and consistently get the correct information out of it, in the format of:
+The trouble is that the letters come in all sorts of messy formats, with inconsistent spacing, capitalisation, and sometimes missing information. Pip's code needs to handle these variations and extract the relevant details reliably. We want to be able to process any letter and consistently get the correct information out of it, in the format of:
 
 ```
 name: {name}, town: {town}
@@ -118,7 +118,7 @@ Open `src/lib.rs` and fill in these functions. They're in order from gentlest to
 
 **Stuck?**
 
-- Handy methods to look up in the docs (https://doc.rust-lang.org/std/primitive.str.html)
+- Look in the [`str` docs](https://doc.rust-lang.org/std/primitive.str.html) for handy methods.
 - `rsplit_once` gives back something called an `Option`. You'll meet it properly on Day 5. For now, this pattern does the job:
 
   ```rust
@@ -131,7 +131,7 @@ Open `src/lib.rs` and fill in these functions. They're in order from gentlest to
 
 ## Your first pull request
 
-For some people this might be their first time contributing to a project on GitHub. The steps below guide you through creating a branch, committing your work, and opening a pull request. If you are well versed in using Github, feel free to skip this section.
+For some people this might be their first time contributing to a project on GitHub. The steps below guide you through creating a branch, committing your work, and opening a pull request. If you are well versed in using GitHub, feel free to skip this section.
 
 1. Make a branch: `git checkout -b day-01`
 2. Do the work, then commit: `git add day-01 && git commit -m "Day 1"`
