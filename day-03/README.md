@@ -22,11 +22,11 @@ Juniper sat Pip down with a mug of cocoa (well away from the Big Book). "This is
 
 "What's the difference?"
 
-"If you give it away, it's theirs. You can't use it any more. If you lend it, you get it back. And while it's lent out, Rust makes sure nobody scribbles on it unless you said they could."
+"If you give it away, it's theirs and you can't use it any more. If you lend it, you get it back. And while it's lent out, Rust makes sure nobody scribbles on it unless you said they could."
 
 Pip thought about the Big Book and the cocoa. "And the compiler checks all of that?"
 
-"Every single time," said Juniper. "Before the code even runs. Nobody ever loses a sleigh key in Rust."
+"Every time, before the code even runs," said Juniper. "Nobody ever loses a sleigh key in Rust."
 
 Bramble, from the corner, muttered something that sounded like _"well, that would have been useful."_
 
@@ -56,15 +56,15 @@ let present = Present::new(zoe, Gift::Teddy);
 
 | You write             | It means                                          | With the sleigh key…                                                                                                  |
 | --------------------- | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| `key: SleighKey`      | **Move.** Ownership is _given_ away.              | You hand the key over. It's theirs now. You can't use it again unless they give it back.                              |
-| `key: &SleighKey`     | **Borrow.** You can read it, not change it.       | You let someone _look_ at the key. You get it back, unchanged. Lots of elves can look at the same time.               |
-| `key: &mut SleighKey` | **Mutable borrow.** You can read _and_ change it. | You lend the key so someone can polish it. While they have it, nobody else can even look. You get it back afterwards. |
+| `key: SleighKey`      | **Move.** Ownership is _given_ away.              | You hand the key over and it's theirs now, so you can't use it again unless they give it back.                       |
+| `key: &SleighKey`     | **Borrow.** You can read it, not change it.       | You let someone _look_ at the key and get it back unchanged. Lots of elves can look at the same time.                 |
+| `key: &mut SleighKey` | **Mutable borrow.** You can read _and_ change it. | You lend the key so someone can polish it, and nobody else can even look until you get it back.                       |
 
 Three rules sit underneath all of this:
 
 1. Every value has exactly **one owner**.
 2. You can have **either** lots of `&` borrows **or** one `&mut` borrow, never both at once.
-3. When the owner goes away (at the end of its `{ }` block), the value is cleaned up. No garbage collector needed.
+3. When the owner goes away (at the end of its `{ }` block), the value is cleaned up, so there's no need for a garbage collector.
 
 That's what people mean when they say Rust is **memory safe**: you can't use something after it's gone, and two bits of code can't change the same thing at the same time by accident.
 
@@ -101,7 +101,7 @@ For each one:
 3. Run `cargo test -p day-03` and **read the error**.
 4. Fix it with the smallest change you can.
 
-> **Heads up:** while a snippet is un-commented but not fixed, Day 3 won't compile at all, so _none_ of its tests will run. That's expected, it's the point of the exercise, and it doesn't affect any other day.
+> **Heads up:** while a snippet is un-commented but not fixed, Day 3 won't compile at all, so _none_ of its tests will run. That's expected, and it doesn't affect any other day.
 
 ### How to read a Rust error
 
@@ -125,18 +125,18 @@ help: consider cloning the value if the performance cost is acceptable   <- a su
 34 |     let present = Present::new(zoe.clone(), Gift::Teddy);
 ```
 
-Read from the top down. The labelled lines tell you a little story: _this_ happened, then _that_. Every error code also has a longer explanation: try `rustc --explain E0382`.
+Read from the top down. The labelled lines show what happened, in order. Every error code also has a longer explanation: try `rustc --explain E0382`.
 
 The `note:` and `help:` lines are suggestions, and they aren't always the best fix. Don't follow the `note:` today: a struct that holds a borrow needs _lifetimes_, which we'll meet on Day 10.
 
 ## Explain it in your own words
 
-When you open your pull request, add a few sentences to the description: **what's the difference between moving and borrowing?** There's no test for this one. Explaining it is the best way to check you've understood it, and reading other people's explanations in the Discussions thread is a great way to see it from a different angle.
+When you open your pull request, add a few sentences to the description: **what's the difference between moving and borrowing?** There's no test for this one. Explaining it is a good way to check you've understood it, and reading other people's explanations in the Discussions thread will show you other ways of thinking about it.
 
 ### Hints and Tips
 
 - Here you will see we have two files in `src/`. One is `lib.rs` and the other is `fixes.rs`. The `lib.rs` file contains the line `pub mod fixes;` which tells Rust to include the `fixes.rs` file as a module. In this case, we are using `lib.rs` as the main entry point for the crate - many projects use a `mod.rs` file instead.
-- A `Vec` is a growable array type provided by the standard library. It stores elements contiguously in memory and allows you to add, remove, and access elements efficiently. If you have comes across vectors or arrays or lists in other languages, `Vec` is the Rust equivalent. It needs to have a specified element type, for example `Vec<i32>` for a vector of 32-bit integers. Unlike some other languages, you cannot mix and match element types within the same vector.
+- A `Vec` is a growable array type provided by the standard library. It stores elements contiguously in memory and allows you to add, remove, and access elements efficiently. If you have come across vectors or arrays or lists in other languages, `Vec` is the Rust equivalent. It needs to have a specified element type, for example `Vec<i32>` for a vector of 32-bit integers. Unlike some other languages, you cannot mix and match element types within the same vector.
 
 ## Resources
 

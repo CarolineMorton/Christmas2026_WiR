@@ -139,7 +139,7 @@ fn test_loads_heaviest_first() {
         present("Ada", GiftKind::Socks, 1),
         present("Ben", GiftKind::Book, 3),
         present("Cat", GiftKind::Teddy, 2),
-        present("Dev", GiftKind::Book, 3),
+        present("Daniel", GiftKind::Book, 3),
         present("Eve", GiftKind::Book, 3),
         present("Fin", GiftKind::Teddy, 2),
     ];
@@ -147,7 +147,7 @@ fn test_loads_heaviest_first() {
 
     assert_eq!(
         names_of(&sleigh.presents),
-        vec!["Ben", "Dev", "Eve", "Ada"],
+        vec!["Ben", "Daniel", "Eve", "Ada"],
         "The three books (9 kg) go on first. The teddies don't fit after that, \
          but Ada's socks (1 kg) still do"
     );
@@ -228,7 +228,7 @@ fn test_loads_the_pile() {
     assert_eq!(
         names_of(&left_over),
         vec![
-            "Ari", "Dina", "Priya", "Maya", "Fin", "Ines", "Lena", "Quinn", "Wren", "Bea", "Hugo"
+            "Alice", "Daisy", "Lucy", "Maya", "Fin", "Emma", "Lena", "Quinn", "Wren", "Bea", "Hugo"
         ],
         "These 11 presents (13 kg) wait for the next trip, lightest last"
     );

@@ -16,7 +16,7 @@ Juniper, the Head Elf of Deliveries, ran a finger down the page and stopped at a
 
 "It's not always simple," Juniper said. "We ended up creating a third column, **It's Complicated**."
 
-"In Rust, we'd call this an _enum_. A child's behaviour is exactly one of these three things, never two, never none. And the complicated ones can carry their reason with them."
+"In Rust, we'd call this an _enum_. A child's behaviour is always exactly one of these three things. And the complicated ones can carry their reason with them."
 
 "And then what?" asked Pip.
 
@@ -60,7 +60,7 @@ error[E0433]: cannot find module or crate `serde` in this scope
    = help: if you wanted to use a crate named `serde`, use `cargo add serde` to add it to your `Cargo.toml`
 ```
 
-That's expected. The tests use serde, and your project doesn't have it yet. Add both crates from the top of the repo:
+That's expected, because the tests use serde and your project doesn't have it yet. Add both crates from the top of the repo:
 
 ```sh
 cargo add -p day-02 serde --features derive
@@ -124,7 +124,7 @@ impl Reindeer {
 ```
 
 - `new` doesn't take `self`, so you call it on the type: `Reindeer::new("Dasher", 10)`. Calling it `new` is just a convention.
-- `describe` takes `&self`, which lets the method look at the reindeer it was called on. You call it with a dot: `dasher.describe()`. We'll look at what the `&` really means on Day 3.
+- `describe` takes `&self`, which lets the method look at the reindeer it was called on. You call it with a dot: `dasher.describe()`. We'll look at what the `&` means on Day 3.
 
 Enums can have `impl` blocks too, which you'll use today for `describe`.
 
@@ -171,7 +171,7 @@ pub struct Reindeer {
 
 Add serde and serde_json, then make the tests in `tests/day_02.rs` pass.
 
-The `Child` struct in `src/lib.rs` starts empty. The tests will tell you what it needs. Each of the other functions has a `todo!()` and a doc comment saying what it's for.
+The `Child` struct in `src/lib.rs` starts empty, and the tests will tell you what it needs. Each of the other functions has a `todo!()` and a doc comment saying what it's for.
 
 When you're done, look at the JSON the tests expect for a Complicated child:
 

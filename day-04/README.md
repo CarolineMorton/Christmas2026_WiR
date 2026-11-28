@@ -12,13 +12,13 @@ The presents were wrapped and piled by the door. Clementine, the reindeer, looke
 
 Bramble had already started loading. "First come, first served," they said, picking up the present at the front of the queue. "That's how we've always done it."
 
-Pip watched the sleigh fill up. Socks, then a book, then a teddy, then another book. When Bramble reached for the next present, a giant teddy, Clementine shook their head. Ninety nine kilos on, one kilo of space left. There were socks further back that would have fitted, but they weren't next in the queue.
+Pip watched the sleigh fill up with socks, books and teddies. When Bramble reached for the next present, a giant teddy, Clementine shook their head. There were ninety nine kilos on already and only one kilo of space left. There were socks further back that would have fitted, but they weren't next in the queue.
 
 "What if," said Pip, "we put the heavy things on first? Then the little things can go in the gaps."
 
-Bramble frowned. Juniper smiled.
+Bramble frowned, but Juniper smiled.
 
-"Try it," said Juniper. "But you'll need to sort the whole pile first. Let's do it properly."
+"Try it," said Juniper, "but you'll need to sort the whole pile first."
 
 ## Today you'll learn
 
@@ -36,7 +36,7 @@ letter ──Day 1──▶ name and town ──Day 2──▶ Child + Gift ─�
                                                                                                          └──▶ left for the next trip
 ```
 
-Every gift now has a weight, and every sleigh has a `max_kg`, the most its reindeer can pull. The presents piled up by the door are in `pile()` in `src/lib.rs`: 45 of them, 113 kg in all. Clementine can pull 100. Today you'll load the sleigh as well as you can, and set aside whatever doesn't fit.
+Every gift now has a weight, and every sleigh has a `max_kg`, the most its reindeer can pull. The presents piled up by the door are in `pile()` in `src/lib.rs`: 45 of them, weighing 113 kg in all, and Clementine can only pull 100. Today you'll load the sleigh as well as you can, and set aside whatever doesn't fit.
 
 ## A struct inside a struct
 
@@ -67,7 +67,7 @@ So the first function to write today is `Present::weight`. Everything else shoul
 
 ## `Vec`, properly
 
-On Day 3 you met `Vec` briefly. A `Vec<T>` is a list of values of type `T` that can grow and shrink. All the values have to be the same type. `T` in this case is `Present`.
+On Day 3 you met `Vec` briefly. A `Vec<T>` is a list of values of type `T` that can grow and shrink, and all the values have to be the same type. Here, `T` is `Present`.
 
 ```rust
 let mut presents: Vec<Present> = Vec::new();   // an empty list
@@ -124,19 +124,19 @@ Read it from top to bottom: _take the presents, look at each one, keep the books
 
 The [`Iterator` docs](https://doc.rust-lang.org/std/iter/trait.Iterator.html) list dozens of methods like these. Have a browse before you start: a few of them will save you a lot of work today.
 
-`iter()` _borrows_ each item, just like `for present in &presents` on Day 3. So the original list is still there afterwards.
+`iter()` _borrows_ each item, just like `for present in &presents` on Day 3, so the original list is still there afterwards.
 
 ### Sorting
 
-[`sort_by_key`](https://doc.rust-lang.org/std/primitive.slice.html#method.sort_by_key) sorts a `Vec` in place, using a closure to say what to sort by. It sorts smallest first. To sort biggest first, have a look at [`std::cmp::Reverse`](https://doc.rust-lang.org/std/cmp/struct.Reverse.html).
+[`sort_by_key`](https://doc.rust-lang.org/std/primitive.slice.html#method.sort_by_key) sorts a `Vec` in place, using a closure to say what to sort by. It sorts smallest first, so to sort biggest first, have a look at [`std::cmp::Reverse`](https://doc.rust-lang.org/std/cmp/struct.Reverse.html).
 
-`sort_by_key` is **stable**: if two presents weigh the same, they stay in the order they were in. The tests rely on this.
+`sort_by_key` is **stable**: if two presents weigh the same, they stay in the order they were in, and the tests rely on this.
 
 ## Tasks
 
 Make the tests in `tests/day_04.rs` pass. Each function in `src/lib.rs` has a `todo!()` and a doc comment saying what it's for.
 
-When you're done, look at the test called `test_loads_the_pile`. If Bramble had loaded the pile in the order it arrived, Clementine would have stopped at 99 kg, with Freya's 5 kg giant teddy next in the queue. Heaviest first, they carry the full 100 kg.
+When you're done, look at the test called `test_loads_the_pile`. If Bramble had loaded the pile in the order it arrived, Clementine would have stopped at 99 kg, with Freya's 5 kg giant teddy next in the queue, but heaviest first, they carry the full 100 kg.
 
 ## Resources
 

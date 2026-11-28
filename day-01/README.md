@@ -15,7 +15,7 @@ Pip, the junior elf, has been tasked with processing all the incoming letters fr
 
 ## How tests work
 
-A **test** is a small function that checks your code does what it should. Ours live in `tests/day_01.rs`. You don't need to change that file, but do have a read. They tell you exactly what's expected.
+A **test** is a small function that checks your code does what it should. Ours live in `tests/day_01.rs`. You don't need to change that file, but do have a read, because the tests tell you exactly what's expected.
 
 ```rust
 #[test]                        // "this function is a test"
@@ -41,7 +41,7 @@ assertion `left == right` failed: Pip expected 'Zoë May' but got 'zoë may'
  right: "Zoë May"
 ```
 
-`left` is what your code produced. `right` is what the test wanted.
+`left` is what your code produced, and `right` is what the test wanted.
 
 > **Tip:** always include `-p day-01`. Plain `cargo test` from the top of the repo runs _every_ day's tests, and the days you haven't started yet will all be red.
 
