@@ -4,7 +4,7 @@ _A 12-day Rust coding challenge from [Women in Rust](https://www.meetup.com/wome
 
 On the 1st of December, a startled junior elf called Pip knocks a mug of cocoa over the Big Book: the Workshop's 200-year-old delivery ledger. Two centuries of lists are destroyed in a big brown puddle.
 
-Juniper, the Head Elf of Deliveries, makes a decision. The Workshop will rebuild the whole system in Rust, starting today.
+Juniper, the Head Elf of Deliveries, decides that the Workshop will rebuild the whole system in Rust, starting today.
 
 The Big Book held everything the Workshop knew. Every letter that arrived at the Workshop was written into it: who it was from, where they lived, and what they wished for. It said who had been nice and who had been naughty, which present each child would get and how it should be wrapped. It said what order the presents went onto the sleigh, so it didn't get too heavy, and whether each house had a chimney wide enough or whether the present would have to go to the front door.
 
@@ -134,7 +134,7 @@ It feels like AI tools are ubiquitous these days, and they can be helpful for le
 
 ## Getting help
 
-- Ask in that day's **Discussions** thread. Someone has probably wondered the same thing.
+- Ask in that day's **Discussions** thread, where someone has probably wondered the same thing.
 - Paste the compiler error, not just "it doesn't work". Rust's error messages are long, but they usually say what's wrong and how to fix it.
 - Try `rustc --explain E0382` (with your error's code) for a longer explanation of any error.
 - The [Rust Book](https://doc.rust-lang.org/book/), [Rust by Example](https://doc.rust-lang.org/rust-by-example/) and the [standard library docs](https://doc.rust-lang.org/std/) are linked from every day.

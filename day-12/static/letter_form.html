@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dear Santa</title>
+    <style>
+      body {
+        font-family: Georgia, serif;
+        max-width: 32rem;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        background: #fdf8f0;
+        color: #2b2b2b;
+      }
+      h1 { color: #a3222b; }
+      label { display: block; margin-top: 1rem; }
+      input {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0.5rem;
+        margin-top: 0.25rem;
+        font: inherit;
+      }
+      button {
+        margin-top: 1.5rem;
+        padding: 0.6rem 1.2rem;
+        font: inherit;
+        background: #1f6b3a;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      .hint { font-size: 0.9rem; color: #666; }
+    </style>
+  </head>
+  <body>
+    <h1>Dear Santa</h1>
+    <form method="post" action="/letters">
+      <label>
+        My name is
+        <input name="name" required>
+      </label>
+      <label>
+        I live in
+        <input name="town" required>
+      </label>
+      <label>
+        I am this many years old
+        <input name="age" type="number" min="0" max="120" required>
+      </label>
+      <label>
+        For Christmas, I would like
+        <input name="wish">
+        <span class="hint">You don't have to say. The elves are good at choosing.</span>
+      </label>
+      <button type="submit">Send my letter</button>
+    </form>
+  </body>
+</html>
