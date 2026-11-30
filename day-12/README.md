@@ -197,10 +197,13 @@ Done, with time to spare? Pick one or two, or come up with your own.
 - **askama and htmx.** Move the HTML into templates with [askama](https://docs.rs/askama), and use [htmx](https://htmx.org/) to update parts of the page without reloading it.
 - **Live updates.** Have the overview update as soon as a letter arrives, with [server-sent events](https://docs.rs/axum/latest/axum/response/sse/index.html).
 - **Tests.** axum routers can be tested without starting a server. See the [testing example](https://github.com/tokio-rs/axum/tree/main/examples/testing).
+- **Add in more tests.** Write additional tests for your server and commands to ensure they behave correctly in different scenarios. How do you add in tests for edge cases, invalid input, or concurrent requests?
 - **Two sleighs.** Turnip can take whatever Clementine leaves behind.
 - **More gifts.** Add a new type that's `Wrappable`. How much of your code did you have to change?
 - **Send letters from the command line.** A `workshop send` command, for the elves who answer the phone.
 - **Make it look nice.** It's Christmas, after all.
+- **Add in tracing.** Use the [tracing](https://docs.rs/tracing) crate to add structured logging to your server and commands and help you debug in the future. I have written a [guide on using tracing](https://www.carolinemorton.co.uk/blog/rust-tracing-logging-fundamentals/) here for reference.
+- **Play around with errors.** Experiment with different ways your server and commands can fail, and how to handle them gracefully. You might want to use anyhow for error handling, instead of the standard `Result` type. See a blog on this here: [Error handling in Rust with anyhow](https://www.carolinemorton.co.uk/blog/rust-error-handling-anyhow-thiserror/).
 
 ## When you're done
 

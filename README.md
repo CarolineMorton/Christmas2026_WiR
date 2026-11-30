@@ -2,6 +2,8 @@
 
 _A 12-day Rust coding challenge from [Women in Rust](https://www.meetup.com/women-in-rust/)._
 
+You can read more about why we made this challenge in the [kick-off post](https://www.carolinemorton.co.uk/blog/workshop-rewrite-12-days-of-rust/).
+
 On the 1st of December, a startled junior elf called Pip knocks a mug of cocoa over the Big Book: the Workshop's 200-year-old delivery ledger. Two centuries of lists are destroyed in a big brown puddle.
 
 Juniper, the Head Elf of Deliveries, decides that the Workshop will rebuild the whole system in Rust, starting today.
