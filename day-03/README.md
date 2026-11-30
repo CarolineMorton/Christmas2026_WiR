@@ -135,7 +135,7 @@ When you open your pull request, add a few sentences to the description: **what'
 
 ### Hints and Tips
 
-- Here you will see we have two files in `src/`. One is `lib.rs` and the other is `fixes.rs`. The `lib.rs` file contains the line `pub mod fixes;` which tells Rust to include the `fixes.rs` file as a module. In this case, we are using `lib.rs` as the main entry point for the crate - many projects use a `mod.rs` file instead.
+- Here you will see we have two files in `src/`. One is `lib.rs` and the other is `fixes.rs`. The `lib.rs` file contains the line `pub mod fixes;` which tells Rust to include the `fixes.rs` file as a module. `lib.rs` is the main entry point for a library crate, in the same way that `main.rs` is for a program. You may also see `mod.rs` files in other projects, which are an older way of setting out a module that has its own folder.
 - A `Vec` is a growable array type provided by the standard library. It stores elements contiguously in memory and allows you to add, remove, and access elements efficiently. If you have come across vectors or arrays or lists in other languages, `Vec` is the Rust equivalent. It needs to have a specified element type, for example `Vec<i32>` for a vector of 32-bit integers. Unlike some other languages, you cannot mix and match element types within the same vector.
 
 ## Resources

@@ -4,7 +4,7 @@ _Topic: generics and (gentle) lifetimes_
 
 ## The story so far
 
-_Previously: the Workshop is rebuilding its cocoa-soaked delivery system in Rust. Every gift is wrapped, even the bike, and they all fit in one sack._
+_Previously: the Workshop is rebuilding its cocoa-soaked delivery system in Rust. Every gift is wrapped, even the bike, and Clementine's sleigh is loaded again._
 
 Bramble, the elder elf, tipped the sack out onto the floor. Socks, a kite, three books, a teddy, the bike with its bow.
 
