@@ -6,15 +6,13 @@ _Topic: `HashMap` and `BTreeMap`_
 
 _Previously: the Workshop is rebuilding its cocoa-soaked delivery system in Rust. Every child is in the manifest, and every problem comes with a reason and an action._
 
-> **Draft story, to be rewritten.**
-
-Juniper had a map of the world pinned to the wall, and a pencil behind each ear.
+Juniper, the Head Elf of Deliveries, had a map of the world pinned to the wall, and a pencil behind each ear.
 
 "I need to know how many presents are going to each town," they said. "How many go down a chimney, how many go through the front door, and how many children we're still checking. Town by town, in order, so the reindeer can plan the route."
 
 Pip started typing. For every present, find the child in the reference book. Then find their address in the chimney record. Then add them to the right town.
 
-"How long does that take?" asked Bramble.
+"How long does that take?" asked Bramble, the elder elf, looking over Pip's shoulder.
 
 "Every time I look someone up, I go through the whole book from the top," said Pip. "It's fine for nine children."
 

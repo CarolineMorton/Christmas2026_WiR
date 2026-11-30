@@ -10,7 +10,7 @@ The presents were wrapped and piled by the door. Clementine, the reindeer, looke
 
 "100 kilos," they said. "Not one gram more. My back isn't what it was."
 
-Bramble had already started loading. "First come, first served," they said, picking up the present at the front of the queue. "That's how we've always done it."
+Bramble, the elder elf, had already started loading. "First come, first served," they said, picking up the present at the front of the queue. "That's how we've always done it."
 
 Pip watched the sleigh fill up with socks, books and teddies. When Bramble reached for the next present, a giant teddy, Clementine shook their head. There were ninety nine kilos on already and only one kilo of space left. There were socks further back that would have fitted, but they weren't next in the queue.
 

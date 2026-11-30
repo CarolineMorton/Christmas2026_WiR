@@ -6,7 +6,7 @@ _Topic: `Option`, and loading data from a file_
 
 _Previously: the Workshop is rebuilding its cocoa-soaked delivery system in Rust. The sleigh is loaded, heaviest presents first, and Clementine is ready to go._
 
-The Big Book had always said the same thing about every home: _down the chimney_. Bramble had never questioned it.
+The Big Book had always said the same thing about every home: _down the chimney_. Bramble, the elder elf, had never questioned it.
 
 Then Pip found two old records in the back of the filing cabinet. One was Santa's Reference Book of Addresses. The other was the Chimney Record, and half of its width column was blank.
 

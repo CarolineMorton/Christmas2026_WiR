@@ -12,7 +12,7 @@ You've been writing `&` since Day 1, in `&str` and `&self`. Today we are going t
 
 The room went quiet. Clementine, the oldest of the sleigh reindeer, looked at the ceiling. Turnip, the youngest, who had only just arrived, looked behind them, in case it was there.
 
-Bramble cleared their throat. "I lent it to someone. In 1987."
+Bramble, the elder elf, cleared their throat. "I lent it to someone. In 1987."
 
 "Who?"
 
@@ -54,11 +54,11 @@ let present = Present::new(zoe, Gift::Teddy);
 
 ## Give or lend? The sleigh key, three ways
 
-| You write             | It means                                          | With the sleigh key…                                                                                                  |
-| --------------------- | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| `key: SleighKey`      | **Move.** Ownership is _given_ away.              | You hand the key over and it's theirs now, so you can't use it again unless they give it back.                       |
-| `key: &SleighKey`     | **Borrow.** You can read it, not change it.       | You let someone _look_ at the key and get it back unchanged. Lots of elves can look at the same time.                 |
-| `key: &mut SleighKey` | **Mutable borrow.** You can read _and_ change it. | You lend the key so someone can polish it, and nobody else can even look until you get it back.                       |
+| You write             | It means                                          | With the sleigh key…                                                                                  |
+| --------------------- | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `key: SleighKey`      | **Move.** Ownership is _given_ away.              | You hand the key over and it's theirs now, so you can't use it again unless they give it back.        |
+| `key: &SleighKey`     | **Borrow.** You can read it, not change it.       | You let someone _look_ at the key and get it back unchanged. Lots of elves can look at the same time. |
+| `key: &mut SleighKey` | **Mutable borrow.** You can read _and_ change it. | You lend the key so someone can polish it, and nobody else can even look until you get it back.       |
 
 Three rules sit underneath all of this:
 
