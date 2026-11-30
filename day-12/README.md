@@ -6,8 +6,6 @@ _Topic: a project, with an [axum](https://docs.rs/axum) web server and a [clap](
 
 _Previously: the Workshop is rebuilding its cocoa-soaked delivery system in Rust. Every elf in the building is reading letters, and the tally is right every time._
 
-> **Draft story, to be rewritten.**
-
 It was Christmas Eve, and the letters hadn't stopped.
 
 "We can't keep carrying sacks of post in from the yard," said Bramble. "Can't the children just tell us?"
@@ -70,13 +68,13 @@ You should see the 51 letters that were already waiting (they're in `data/letter
 
 ## A tour of the starter
 
-| File | What's in it |
-| --- | --- |
-| `src/lib.rs` | Code that both programs share: the `Letter` type, the `Workshop` that the server keeps everything in, and `escape_html`. Most of your pipeline will go here. |
-| `src/bin/server.rs` | The server: three routes, written out with lots of comments. |
-| `src/bin/workshop.rs` | The `workshop` tool: one command, `letters`. |
-| `static/letter_form.html` | The "Dear Santa" form. |
-| `data/` | The letters that were already here, the naughty list, the address book and the chimney record. See [The data](#the-data). |
+| File                      | What's in it                                                                                                                                                 |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `src/lib.rs`              | Code that both programs share: the `Letter` type, the `Workshop` that the server keeps everything in, and `escape_html`. Most of your pipeline will go here. |
+| `src/bin/server.rs`       | The server: three routes, written out with lots of comments.                                                                                                 |
+| `src/bin/workshop.rs`     | The `workshop` tool: one command, `letters`.                                                                                                                 |
+| `static/letter_form.html` | The "Dear Santa" form.                                                                                                                                       |
+| `data/`                   | The letters that were already here, the naughty list, the address book and the chimney record. See [The data](#the-data).                                    |
 
 A crate can have one library (`src/lib.rs`) and as many programs as you like (`src/bin/*.rs`). Each program uses the library like any other crate (`use day_12::Letter;`), which is how the server and `workshop` can both use `Letter`, without either one having its own copy.
 

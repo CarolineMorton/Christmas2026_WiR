@@ -124,9 +124,7 @@ When you comment on someone's PR or Discussions post:
 
 ## Solutions
 
-Worked solutions are released in two batches into the [`solutions/`](solutions/) folder: Days 1 to 6 first, then Days 7 to 12 a week later. To get them into your fork, click **Sync fork** on your fork's GitHub page, then `git pull` on your `main` branch.
-
-They're one way to do it. If yours is different and the tests pass, it's just as good. Share it in the Discussions so others can compare.
+There are no official solutions. Instead, everyone shares their pull request in that day's thread in [the challenge Discussions](https://github.com/CarolineMorton/Christmas2026_WiR/discussions), so if you're stuck, or you've finished and want to see another way of doing it, that's the place to look. If the tests pass, your solution is as good as anyone's.
 
 ## A note on AI
 
